@@ -99,7 +99,7 @@ const PACKAGE_MANAGERS = [
     { name: "yarn", detectFiles: ["yarn.lock"], installCmd: "yarn install" },
     { name: "npm", detectFiles: ["package-lock.json"], installCmd: "npm install" },
     // Fallback for package.json without lockfile
-    { name: "npm", detectFiles: ["package.json"], installCmd: "npm install" },
+    { name: "bun", detectFiles: ["package.json"], installCmd: "bun install" },
     // Python
     { name: "poetry", detectFiles: ["poetry.lock"], installCmd: "poetry install" },
     { name: "pipenv", detectFiles: ["Pipfile.lock"], installCmd: "pipenv install" },
